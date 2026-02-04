@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>沙海奇遇·无忧惠享 - 无忧行 × 沙特旅游局 2025联合营销结案成果</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #006C35;
+            --primary-dark: #005a2d;
+        }
+        
+        * {
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes progressBar {
+            from { width: 0; }
+        }
+        
+        .animate-fadeIn {
+            animation: fadeIn 0.6s ease-out;
+        }
+        
+        .animate-progress {
+            animation: progressBar 1s ease-out;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        }
+        
+        .dark .gradient-bg {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+        
+        .card-hover {
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 4px;
+        }
+        
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 4px;
+        }
+        
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+        
+        .dark .custom-scrollbar::-webkit-scrollbar-track {
+            background: #1f2937;
+        }
+        
+        .dark .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #4b5563;
+        }
+        
+        .dark .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #6b7280;
+        }
+        
+        /* 进度圆环样式 */
+        .progress-circle {
+            stroke-linecap: round;
+        }
+        
+        /* 打印样式 */
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            
+            .card {
+                break-inside: avoid;
+                box-shadow: none !important;
+                border: 1px solid #ddd !important;
+            }
+            
+            body {
+                background: white !important;
+                color: black !important;
+            }
+            
+            .dark {
+                background: white !important;
+                color: black !important;
+            }
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#006C35',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="gradient-bg min-h-screen text-gray-900 dark:text-gray-50">
+    <!-- 主题切换按钮 -->
+    <div class="no-print fixed top-4 right-4 z-50 flex gap-2">
+        <button id="themeToggle" class="p-3 rounded-full bg-white dark:bg-gray-800 shadow-lg hover:shadow-xl transition-shadow">
+            <i id="themeIcon" class="fas fa-moon text-gray-700 dark:text-yellow-500 text-xl"></i>
+        </button>
+        <button id="printButton" class="p-3 rounded-full bg-white dark:bg-gray-800 shadow-lg hover:shadow-xl transition-shadow">
+            <i class="fas fa-print text-gray-700 dark:text-gray-300 text-xl"></i>
+        </button>
+    </div>
+
+    <div class="container mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+        <!-- 横幅部分 -->
+        <div class="rounded-xl border border-gray-200 dark:border-gray-800 bg-gradient-to-r from-[#006C35] to-blue-700 text-white shadow-sm hover:shadow-md transition-all duration-200 card-hover mb-8">
+            <div class="p-6">
+                <div class="flex flex-wrap items-center justify-between">
+                    <div>
+                        <h1 class="text-3xl font-bold md:text-4xl">
+                            🌍 「沙海奇遇·无忧惠享」
+                        </h1>
+                        <p class="mt-2 text-xl opacity-90">
+                            无忧行 × 沙特旅游局 2025联合营销结案成果
+                        </p>
+                        <p class="mt-2 max-w-2xl text-lg opacity-80">
+                            一场高净值人群与新兴目的地的双向奔赴
+                        </p>
+                    </div>
+                    <div class="mt-4 sm:mt-0">
+                        <div class="rounded-lg bg-white/20 p-4 backdrop-blur-sm">
+                            <p class="font-semibold">品效协同闭环验证成功</p>
+                            <p class="text-sm">从兴趣激发到真实转化高效贯通</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- KPI卡片 -->
+        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 mb-8">
+            <!-- 总曝光量卡片 -->
+            <div class="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 shadow-sm hover:shadow-md transition-all duration-200 card-hover">
+                <div class="p-6">
+                    <div class="flex items-start justify-between">
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-50">
+                                总曝光量
+                            </h3>
+                            <p class="mt-1 text-2xl font-bold text-gray-900 dark:text-gray-50">
+                                13,103,615
+                            </p>
+                        </div>
+                        <div class="relative w-20 h-20">
+                            <svg class="w-full h-full transform -rotate-90">
+                                <circle cx="50%" cy="50%" r="36" stroke-width="8" class="fill-none stroke-gray-200 dark:stroke-gray-800"></circle>
+                                <circle id="progress1" cx="50%" cy="50%" r="36" stroke-width="8" class="fill-none stroke-[#006C35] transition-all duration-1000 ease-out progress-circle" stroke-dasharray="226.1946710584651" stroke-dashoffset="48.7"></circle>
+                            </svg>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <span class="font-bold text-emerald-600 dark:text-emerald-500 text-xl">
+                                    128%
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-gray-600 dark:text-gray-400">目标值</span>
+                            <span class="text-gray-900 dark:text-gray-50">10,200,000</span>
+                        </div>
+                        <div class="mt-1 flex justify-between text-sm">
+                            <span class="text-gray-600 dark:text-gray-400">完成率</span>
+                            <span class="text-emerald-600 dark:text-emerald-500">
+                                128%
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-4 text-sm text-gray-600 dark:text-gray-400">
+                        实际达成超出目标28%
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 订单总量卡片 -->
+            <div class="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 shadow-sm hover:shadow-md transition-all duration-200 card-hover">
+                <div class="p-6">
+                    <div class="flex items-start justify-between">
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-50">
+                                订单总量
+                            </h3>
+                            <p class="mt-1 text-2xl font-bold text-gray-900 dark:text-gray-50">
+                                19,852
+                            </p>
+                        </div>
+                        <div class="relative w-20 h-20">
+                            <svg class="w-full h-full transform -rotate-90">
+                                <circle cx="50%" cy="50%" r="36" stroke-width="8" class="fill-none stroke-gray-200 dark:stroke-gray-800"></circle>
+                                <circle id="progress2" cx="50%" cy="50%" r="36" stroke-width="8" class="fill-none stroke-[#006C35] transition-all duration-1000 ease-out progress-circle" stroke-dasharray="226.1946710584651" stroke-dashoffset="59.2"></circle>
+                            </svg>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <span class="font-bold text-emerald-600 dark:text-emerald-500 text-xl">
+                                    117%
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-gray-600 dark:text-gray-400">目标值</span>
+                            <span class="text-gray-900 dark:text-gray-50">17,000</span>
+                        </div>
+                        <div class="mt-1 flex justify-between text-sm">
+                            <span class="text-gray-600 dark:text-gray-400">完成率</span>
+                            <span class="text-emerald-600 dark:text-emerald-500">
+                                117%
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-4 text-sm text-gray-600 dark:text-gray-400">
+                        实际达成超出目标17%
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 分隔线 -->
+        <div class="relative my-8">
+            <div class="absolute inset-0 flex items-center">
+                <div class="w-full border-t border-gray-300 dark:border-gray-700"></div>
+            </div>
+            <div class="relative flex justify-center">
+                <span class="px-3 bg-gradient-to-b from-gray-50 to-gray-100 dark:from-gray-950 dark:to-gray-900 text-gray-500 dark:text-gray-400 text-sm">
+                    ✦
+                </span>
+            </div>
+        </div>
+        
+        <!-- 用户增长与转化表现 -->
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-4">
+                用户增长与转化表现
+            </h2>
+            <p class="text-gray-600 dark:text-gray-400 mb-6">
+                2025年7-12月累计访沙用户：325,492人（同比2024年增长33.18%）
+            </p>
+            
+            <div class="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 shadow-sm hover:shadow-md transition-all duration-200 card-hover">
+                <div class="p-6">
+                    <h3 class="text-lg font-medium text-gray-900 dark:text-gray-50 mb-6">用户增长趋势</h3>
+                    
+                    <!-- 柱状图 -->
+                    <div class="mt-8">
+                        <div class="flex items-end justify-between h-48 mb-8">
+                            <div class="flex flex-col items-center flex-1 px-2">
+                                <div class="relative w-full">
+                                    <div class="w-full bg-gradient-to-t from-[#006C35] to-[#008F4C] rounded-t-lg transition-all duration-1000 ease-out bar-animation" style="height: 0%" data-height="70%">
+                                        <div class="absolute -top-8 left-1/2 transform -translate-x-1/2 text-xs font-medium bar-value">2,500</div>
+                                    </div>
+                                </div>
+                                <div class="mt-2 text-center">
+                                    <div class="text-sm font-medium">7月</div>
+                                    <div class="text-xs text-green-600 dark:text-green-400">+15%</div>
+                                </div>
+                            </div>
+                            <div class="flex flex-col items-center flex-1 px-2">
+                                <div class="relative w-full">
+                                    <div class="w-full bg-gradient-to-t from-[#006C35] to-[#008F4C] rounded-t-lg transition-all duration-1000 ease-out bar-animation" style="height: 0%" data-height="85%">
+                                        <div class="absolute -top-8 left-1/2 transform -translate-x-1/2 text-xs font-medium bar-value">3,200</div>
+                                    </div>
+                                </div>
+                                <div class="mt-2 text-center">
+                                    <div class="text-sm font-medium">8月</div>
+                                    <div class="text-xs text-green-600 dark:text-green-400">+22%</div>
+                                </div>
+                            </div>
+                            <div class="flex flex-col items-center flex-1 px-2">
+                                <div class="relative w-full">
+                                    <div class="w-full bg-gradient-to-t from-[#006C35] to-[#008F4C] rounded-t-lg transition-all duration-1000 ease-out bar-animation" style="height: 0%" data-height="100%">
+                                        <div class="absolute -top-8 left-1/2 transform -translate-x-1/2 text-xs font-medium bar-value">4,800</div>
+                                    </div>
+                                </div>
+                                <div class="mt-2 text-center">
+                                    <div class="text-sm font-medium">9月</div>
+                                    <div class="text-xs text-green-600 dark:text-green-400">+35%</div>
+                                </div>
+                            </div>
+                            <div class="flex flex-col items-center flex-1 px-2">
+                                <div class="relative w-full">
+                                    <div class="w-full bg-gradient-to-t from-[#006C35] to-[#008F4C] rounded-t-lg transition-all duration-1000 ease-out bar-animation" style="height: 0%" data-height="95%">
+                                        <div class="absolute -top-8 left-1/2 transform -translate-x-1/2 text-xs font-medium bar-value">5,200</div>
+                                    </div>
+                                </div>
+                                <div class="mt-2 text-center">
+                                    <div class="text-sm font-medium">10月</div>
+                                    <div class="text-xs text-green-600 dark:text-green-400">+40%</div>
+                                </div>
+                            </div>
+                            <div class="flex flex-col items-center flex-1 px-2">
+                                <div class="relative w-full">
+                                    <div class="w-full bg-gradient-to-t from-[#006C35] to-[#008F4C] rounded-t-lg transition-all duration-1000 ease-out bar-animation" style="height: 0%" data-height="90%">
+                                        <div class="absolute -top-8 left-1/2 transform -translate-x-1/2 text-xs font-medium bar-value">6,800</div>
+                                    </div>
+                                </div>
+                                <div class="mt-2 text-center">
+                                    <div class="text-sm font-medium">11月</div>
+                                    <div class="text-xs text-green-600 dark:text-green-400">+50%</div>
+                                </div>
+                            </div>
+                            <div class="flex flex-col items-center flex-1 px-2">
+                                <div class="relative w-full">
+                                    <div class="w-full bg-gradient-to-t from-[#006C35] to-[#008F4C] rounded-t-lg transition-all duration-1000 ease-out bar-animation" style="height: 0%" data-height="60%">
+                                        <div class="absolute -top-8 left-1/2 transform -translate-x-1/2 text-xs font-medium bar-value">2,352</div>
+                                    </div>
+                                </div>
+                                <div class="mt-2 text-center">
+                                    <div class="text-sm font-medium">12月</div>
+                                    <div class="text-xs text-green-600 dark:text-green-400">+18%</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="text-sm text-gray-600 dark:text-gray-400">
+                            <p>黄金转化期：9–11月订单集中爆发，占全年超60%</p>
+                            <p class="mt-1">核心客源地TOP 3：广州、北京、上海（合计订单 >6,000单）</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 分隔线 -->
+        <div class="relative my-8">
+            <div class="absolute inset-0 flex items-center">
+                <div class="w-full border-t border-gray-300 dark:border-gray-700"></div>
+            </div>
+            <div class="relative flex justify-center">
+                <span class="px-3 bg-gradient-to-b from-gray-50 to-gray-100 dark:from-gray-950 dark:to-gray-900 text-gray-500 dark:text-gray-400 text-sm">
+                    ✦
+                </span>
+            </div>
+        </div>
+        
+        <!-- 用户行为洞察 -->
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-6">
+                用户行为洞察
+            </h2>
+            
+            <div class="grid grid-cols-1 gap-6 md:grid-cols-2 animate-fadeIn">
+                <!-- 基础信息分析 -->
+                <div class="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 shadow-sm hover:shadow-md transition-all duration-200 card-hover">
+                    <div class="space-y-6 p-6">
+                        <h3 class="text-lg font-medium text-gray-900 dark:text-gray-50">基础信息分析</h3>
+                        
+                        <div class="space-y-4">
+                            <div>
+                                <h4 class="text-sm font-medium text-gray-500 dark:text-gray-400">用户性别分布</h4>
+                                <p class="mt-1 text-gray-900 dark:text-gray-50">男性 88% / 女性 12%</p>
+                            </div>
+                            
+                            <div>
+                                <h4 class="text-sm font-medium text-gray-500 dark:text-gray-400">年龄段</h4>
+                                <p class="mt-1 text-gray-900 dark:text-gray-50">35–50 岁（成熟、高净值人群）</p>
+                            </div>
+                            
+                            <div>
+                                <h4 class="text-sm font-medium text-gray-500 dark:text-gray-400">地区分布</h4>
+                                
+                                <!-- 一线城市柱状图 -->
+                                <div class="mt-4">
+                                    <div class="mb-2 flex justify-between">
+                                        <span class="text-sm font-medium text-blue-600 dark:text-blue-400">一线城市</span>
+                                        <span class="text-sm text-gray-600 dark:text-gray-400">
+                                            68,940 用户
+                                        </span>
+                                    </div>
+                                    <div class="h-6 w-full rounded-full bg-gray-200 dark:bg-gray-800">
+                                        <div class="h-full rounded-full bg-blue-500 animate-progress" style="width: 98.5%"></div>
+                                    </div>
+                                    <div class="mt-1 flex justify-between text-xs text-gray-500 dark:text-gray-400">
+                                        <span>0</span>
+                                        <span>70,000</span>
+                                    </div>
+                                </div>
+
+                                <!-- 二线城市柱状图 -->
+                                <div class="mt-6">
+                                    <div class="mb-2 flex justify-between">
+                                        <span class="text-sm font-medium text-green-600 dark:text-green-400">二线城市</span>
+                                        <span class="text-sm text-gray-600 dark:text-gray-400">
+                                            68,323 用户
+                                        </span>
+                                    </div>
+                                    <div class="h-6 w-full rounded-full bg-gray-200 dark:bg-gray-800">
+                                        <div class="h-full rounded-full bg-green-500 animate-progress" style="width: 97.6%"></div>
+                                    </div>
+                                    <div class="mt-1 flex justify-between text-xs text-gray-500 dark:text-gray-400">
+                                        <span>0</span>
+                                        <span>70,000</span>
+                                    </div>
+                                </div>
+
+                                <p class="mt-3 text-sm text-gray-600 dark:text-gray-400">
+                                    用户主要集中在经济发达的一线城市及省会城市，其中广东、江苏、北京为前三大客源地
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 旅行偏好洞察 -->
+                <div class="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 shadow-sm hover:shadow-md transition-all duration-200 card-hover">
+                    <div class="space-y-6 p-6">
+                        <h3 class="text-lg font-medium text-gray-900 dark:text-gray-50">旅行偏好洞察</h3>
+                        
+                        <div class="space-y-6">
+                            <div>
+                                <h4 class="text-sm font-medium text-gray-500 dark:text-gray-400">偏好旅行方式</h4>
+                                <div class="mt-2 space-y-2">
+                                    <div class="flex items-center">
+                                        <div class="w-24 text-sm text-gray-600 dark:text-gray-400">自由行</div>
+                                        <div class="ml-2 flex-1">
+                                            <div class="relative h-2 w-full overflow-hidden rounded-full bg-gray-200 dark:bg-gray-800">
+                                                <div class="h-full bg-[#006C35] animate-progress" style="width: 72%"></div>
+                                            </div>
+                                        </div>
+                                        <div class="ml-2 w-10 text-right text-sm font-medium">72%</div>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <div class="w-24 text-sm text-gray-600 dark:text-gray-400">半自由行</div>
+                                        <div class="ml-2 flex-1">
+                                            <div class="relative h-2 w-full overflow-hidden rounded-full bg-gray-200 dark:bg-gray-800">
+                                                <div class="h-full bg-[#006C35] animate-progress" style="width: 28%"></div>
+                                            </div>
+                                        </div>
+                                        <div class="ml-2 w-10 text-right text-sm font-medium">28%</div>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <div class="w-24 text-sm text-gray-600 dark:text-gray-400">主题路线</div>
+                                        <div class="ml-2 flex-1">
+                                            <div class="relative h-2 w-full overflow-hidden rounded-full bg-gray-200 dark:bg-gray-800">
+                                                <div class="h-full bg-[#006C35] animate-progress" style="width: 17%"></div>
+                                            </div>
+                                        </div>
+                                        <div class="ml-2 w-10 text-right text-sm font-medium">17%</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h4 class="text-sm font-medium text-gray-500 dark:text-gray-400">预算分布</h4>
+                                <div class="mt-2 space-y-2">
+                                    <div class="flex items-center">
+                                        <div class="w-24 text-sm text-gray-600 dark:text-gray-400">30,000元以上</div>
+                                        <div class="ml-2 flex-1">
+                                            <div class="relative h-2 w-full overflow-hidden rounded-full bg-gray-200 dark:bg-gray-800">
+                                                <div class="h-full bg-[#006C35] animate-progress" style="width: 9%"></div>
+                                            </div>
+                                        </div>
+                                        <div class="ml-2 w-10 text-right text-sm font-medium">9%</div>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <div class="w-24 text-sm text-gray-600 dark:text-gray-400">20,000元左右</div>
+                                        <div class="ml-2 flex-1">
+                                            <div class="relative h-2 w-full overflow-hidden rounded-full bg-gray-200 dark:bg-gray-800">
+                                                <div class="h-full bg-[#006C35] animate-progress" style="width: 20%"></div>
+                                            </div>
+                                        </div>
+                                        <div class="ml-2 w-10 text-right text-sm font-medium">20%</div>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <div class="w-24 text-sm text-gray-600 dark:text-gray-400">10,000元左右</div>
+                                        <div class="ml-2 flex-1">
+                                            <div class="relative h-2 w-full overflow-hidden rounded-full bg-gray-200 dark:bg-gray-800">
+                                                <div class="h-full bg-[#006C35] animate-progress" style="width: 34%"></div>
+                                            </div>
+                                        </div>
+                                        <div class="ml-2 w-10 text-right text-sm font-medium">34%</div>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <div class="w-24 text-sm text-gray-600 dark:text-gray-400">5,000元以下</div>
+                                        <div class="ml-2 flex-1">
+                                            <div class="relative h-2 w-full overflow-hidden rounded-full bg-gray-200 dark:bg-gray-800">
+                                                <div class="h-full bg-[#006C35] animate-progress" style="width: 15%"></div>
+                                            </div>
+                                        </div>
+                                        <div class="ml-2 w-10 text-right text-sm font-medium">15%</div>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <div class="w-24 text-sm text-gray-600 dark:text-gray-400">未指定</div>
+                                        <div class="ml-2 flex-1">
+                                            <div class="relative h-2 w-full overflow-hidden rounded-full bg-gray-200 dark:bg-gray-800">
+                                                <div class="h-full bg-[#006C35] animate-progress" style="width: 22%"></div>
+                                            </div>
+                                        </div>
+                                        <div class="ml-2 w-10 text-right text-sm font-medium">22%</div>
+                                    </div>
+                                </div>
+                                <p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                                    中高客单为主，用户对品质与性价比并重
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 分隔线 -->
+        <div class="relative my-8">
+            <div class="absolute inset-0 flex items-center">
+                <div class="w-full border-t border-gray-300 dark:border-gray-700"></div>
+            </div>
+            <div class="relative flex justify-center">
+                <span class="px-3 bg-gradient-to-b from-gray-50 to-gray-100 dark:from-gray-950 dark:to-gray-900 text-gray-500 dark:text-gray-400 text-sm">
+                    ✦
+                </span>
+            </div>
+        </div>
+        
+        <!-- 全域营销触达矩阵 -->
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-6">
+                全域营销触达矩阵
+            </h2>
+            
+            <div class="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 shadow-sm hover:shadow-md transition-all duration-200 card-hover">
+                <div class="p-6">
+                    <h3 class="text-lg font-medium text-gray-900 dark:text-gray-50">营销渠道表现</h3>
+                    
+                    <div class="mt-6 overflow-x-auto custom-scrollbar">
+                        <table class="min-w-full divide-y divide-gray-200 dark:divide-gray-800">
+                            <thead>
+                                <tr>
+                                    <th class="px-4 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500 dark:text-gray-400">
+                                        渠道
+                                    </th>
+                                    <th class="px-4 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500 dark:text-gray-400">
+                                        曝光量
+                                    </th>
+                                    <th class="px-4 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500 dark:text-gray-400">
+                                        订单贡献
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200 dark:divide-gray-800">
+                                <tr>
+                                    <td class="whitespace-nowrap px-4 py-3 text-sm text-gray-900 dark:text-gray-50">
+                                        无忧行APP（开屏+首页+弹窗+Push）
+                                    </td>
+                                    <td class="whitespace-nowrap px-4 py-3 text-sm font-medium text-gray-900 dark:text-gray-50">
+                                        11,020,000
+                                    </td>
+                                    <td class="whitespace-nowrap px-4 py-3 text-sm text-gray-900 dark:text-gray-50">
+                                        17,094
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="whitespace-nowrap px-4 py-3 text-sm text-gray-900 dark:text-gray-50">
+                                        社交媒体（微博/微信/小红书/抖音）
+                                    </td>
+                                    <td class="whitespace-nowrap px-4 py-3 text-sm font-medium text-gray-900 dark:text-gray-50">
+                                        1,840,000
+                                    </td>
+                                    <td class="whitespace-nowrap px-4 py-3 text-sm text-gray-900 dark:text-gray-50">
+                                        2,364
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="whitespace-nowrap px-4 py-3 text-sm text-gray-900 dark:text-gray-50">
+                                        线下推广（海报+活动）
+                                    </td>
+                                    <td class="whitespace-nowrap px-4 py-3 text-sm font-medium text-gray-900 dark:text-gray-50">
+                                        240,000
+                                    </td>
+                                    <td class="whitespace-nowrap px-4 py-3 text-sm text-gray-900 dark:text-gray-50">
+                                        394
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="mt-6 space-y-4">
+                        <div class="rounded-lg bg-purple-50 p-4 dark:bg-purple-900/20">
+                            <h4 class="flex items-center font-medium text-purple-800 dark:text-purple-300">
+                                <span class="mr-2 flex h-4 w-4 items-center justify-center rounded-full bg-purple-200 text-xs">•</span>
+                                KOL 种草联动
+                            </h4>
+                            <ul class="mt-2 space-y-1 pl-6">
+                                <li class="relative text-sm text-gray-600 dark:text-gray-400 before:absolute before:-left-4 before:top-2 before:h
